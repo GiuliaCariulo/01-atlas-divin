@@ -4,6 +4,25 @@
   padding: 0;
 }
 
+:root {
+  --color-background: #ffffff;
+  --color-text-main: #515050;
+  --color-background-components: #bcbfc3;
+  --color-text-secondary: #000000;
+  --color-yellow: #f8af27;
+  --color-blue: #279ef8;
+  --color-red: #f82727;
+  --color-green: #12965d;
+  // // dark mode color
+  // --color-white: #ffffff;
+  // --color-gray-medium: #515050;
+  // --color-yellow: #f7f43e;
+  // --color-black: #000000;
+  // --color-green: #76e5b5;
+  // --color-blue: #a3d7ff;
+  // --color-red: #f8a7a7;
+  // --color-gray-light: #bcbfc3;
+}
 a {
   color: inherit;
 }
