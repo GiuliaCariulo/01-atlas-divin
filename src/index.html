@@ -8,24 +8,32 @@
   </head>
   <body>
     <header>
-      <h2>Atlas Divin</h2>
-      <nav>
-        <ul>
-          <li>Mes favoris</li>
-          <li>Dieu du jour</li>
-          <li><button>dark</button></li>
-        </ul>
-      </nav>
+      <div class="container">
+        <div class="row">
+          <div class="col">
+            <h2>Atlas Divin</h2>
+            <nav>
+              <ul>
+                <li>Mes favoris</li>
+                <li>Dieu du jour</li>
+              </ul>
+            </nav>
+            <button>dark</button>
+          </div>
+        </div>
+      </div>
     </header>
     <main>
       <div class="container">
         <div class="row">
           <div class="col-12 col-lg-9 offset-lg-3">
             <h1>Voir les dieux des panthéons</h1>
+            <!-- Est-ce que l'article doit être entourée d'une section "rubrique du jour"? -->
             <article>
-              <h2>Dieu du jour</h2>
-              <h3>Bacchus</h3>
-              <p>Dieu romain du vin</p>
+              <!-- Est-ce que dieu du jour c'est bien un h3 ou bien c'est un tag ? -->
+              <h3>Dieu du jour</h3>
+              <h2>Bacchus</h2>
+              <h4>Dieu romain du vin</h4>
               <p>
                 Egalement Dieu de l'ivresse, des débordements, de la nature et
                 des festivités.
@@ -36,54 +44,362 @@
                 autre nom de Liber Pater, un dieu latin de la fécondité.
               </p>
               <div>
-                <nav>En savoir plus</nav>
-                <div>-></div>
+                <nav>
+                  <p>En savoir plus</p>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                  >
+                    <g clip-path="url(#clip0_105_894)">
+                      <path
+                        d="M5 12H19"
+                        stroke="#515050"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M15 16L19 12"
+                        stroke="#515050"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M15 8L19 12"
+                        stroke="#515050"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_105_894">
+                        <rect width="24" height="24" fill="white" />
+                      </clipPath>
+                    </defs>
+                  </svg>
+                </nav>
               </div>
             </article>
           </div>
         </div>
       </div>
-      <section>
+      <section class="god-presentation">
+        <!-- est-ce que je dois faire une section uniquement pour le groupe d'articles ou bien j'englobe avec les god-filter -->
         <div class="container">
           <div class="row">
-            <div class="col-12 col-lg-3">panthéons populaires</div>
-            <div class="col-12 col-lg-9">
-              <div class="deus deus-article">
-                <article>Athena</article>
-                <article>Mars</article>
-                <article>Ra</article>
-                <article>Freya</article>
-                <article>Loki</article>
-                <article>Fortuna</article>
-                <article>Artémis</article>
-                <article>Anubis</article>
-                <article>Zeus</article>
-                <article>Lucifer</article>
-                <article>Hel</article>
-                <article>Isis</article>
+            <div class="col-12 col-lg-3">
+              <h2>Panthéons populaires</h2>
+              <div class="god-filter">
+                <ul>
+                  <li><button>Panthéon grec</button></li>
+                  <li><button>Panthéon égyptien</button></li>
+                  <li><button>Panthéon nordique</button></li>
+                  <li><button>Panthéon romain</button></li>
+                </ul>
               </div>
+            </div>
+            <div class="col-12 col-lg-3">
+              <article>
+                <img
+                  src="/src/img/e681940e7fa761d9f8bf427dfd825db2567875d0.png"
+                  alt="Déesse Athena"
+                />
+                <h2>Athéna</h2>
+                <p>Panthéon grec</p>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="23"
+                  viewBox="0 0 24 23"
+                  fill="none"
+                >
+                  <path
+                    d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                    fill="#279EF8"
+                  />
+                </svg>
+                <h3>Déesse de la guerre</h3>
+              </article>
+            </div>
+            <div class="col-12 col-lg-3">
+              <article>
+                <img
+                  src="/src/img/e681940e7fa761d9f8bf427dfd825db2567875d0.png"
+                  alt="Déesse Athena"
+                />
+                <h2>Mars</h2>
+                <p>Panthéon grec</p>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="23"
+                  viewBox="0 0 24 23"
+                  fill="none"
+                >
+                  <path
+                    d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                    fill="#279EF8"
+                  />
+                </svg>
+                <h3>Déesse de la guerre</h3>
+              </article>
+            </div>
+            <div class="col-12 col-lg-3">
+              <article>
+                <img
+                  src="/src/img/e681940e7fa761d9f8bf427dfd825db2567875d0.png"
+                  alt="Déesse Athena"
+                />
+                <h2>Ra</h2>
+                <p>Panthéon grec</p>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="23"
+                  viewBox="0 0 24 23"
+                  fill="none"
+                >
+                  <path
+                    d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                    fill="#279EF8"
+                  />
+                </svg>
+                <h3>Déesse de la guerre</h3>
+              </article>
+            </div>
+            <div class="col-12 col-lg-3">
+              <article>
+                <img
+                  src="/src/img/e681940e7fa761d9f8bf427dfd825db2567875d0.png"
+                  alt="Déesse Athena"
+                />
+                <h2>Freya</h2>
+                <p>Panthéon grec</p>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="23"
+                  viewBox="0 0 24 23"
+                  fill="none"
+                >
+                  <path
+                    d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                    fill="#279EF8"
+                  />
+                </svg>
+                <h3>Déesse de la guerre</h3>
+              </article>
+            </div>
+            <div class="col-12 col-lg-3">
+              <article>
+                <img
+                  src="/src/img/e681940e7fa761d9f8bf427dfd825db2567875d0.png"
+                  alt="Déesse Athena"
+                />
+                <h2>Loki</h2>
+                <p>Panthéon grec</p>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="23"
+                  viewBox="0 0 24 23"
+                  fill="none"
+                >
+                  <path
+                    d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                    fill="#279EF8"
+                  />
+                </svg>
+                <h3>Déesse de la guerre</h3>
+              </article>
+            </div>
+            <div class="col-12 col-lg-3">
+              <article>
+                <img
+                  src="/src/img/e681940e7fa761d9f8bf427dfd825db2567875d0.png"
+                  alt="Déesse Athena"
+                />
+                <h2>Fortuna</h2>
+                <p>Panthéon grec</p>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="23"
+                  viewBox="0 0 24 23"
+                  fill="none"
+                >
+                  <path
+                    d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                    fill="#279EF8"
+                  />
+                </svg>
+                <h3>Déesse de la guerre</h3>
+              </article>
+            </div>
+            <div class="col-12 col-lg-3">
+              <article>
+                <img
+                  src="/src/img/e681940e7fa761d9f8bf427dfd825db2567875d0.png"
+                  alt="Déesse Athena"
+                />
+                <h2>Artémis</h2>
+                <p>Panthéon grec</p>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="23"
+                  viewBox="0 0 24 23"
+                  fill="none"
+                >
+                  <path
+                    d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                    fill="#279EF8"
+                  />
+                </svg>
+                <h3>Déesse de la guerre</h3>
+              </article>
+            </div>
+            <div class="col-12 col-lg-3">
+              <article>
+                <img
+                  src="/src/img/e681940e7fa761d9f8bf427dfd825db2567875d0.png"
+                  alt="Déesse Athena"
+                />
+                <h2>Anubis</h2>
+                <p>Panthéon grec</p>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="23"
+                  viewBox="0 0 24 23"
+                  fill="none"
+                >
+                  <path
+                    d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                    fill="#279EF8"
+                  />
+                </svg>
+                <h3>Déesse de la guerre</h3>
+              </article>
+            </div>
+            <div class="col-12 col-lg-3">
+              <article>
+                <img
+                  src="/src/img/e681940e7fa761d9f8bf427dfd825db2567875d0.png"
+                  alt="Déesse Athena"
+                />
+                <h2>Zeus</h2>
+                <p>Panthéon grec</p>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="23"
+                  viewBox="0 0 24 23"
+                  fill="none"
+                >
+                  <path
+                    d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                    fill="#279EF8"
+                  />
+                </svg>
+                <h3>Déesse de la guerre</h3>
+              </article>
+            </div>
+            <div class="col-12 col-lg-3">
+              <article>
+                <img
+                  src="/src/img/e681940e7fa761d9f8bf427dfd825db2567875d0.png"
+                  alt="Déesse Athena"
+                />
+                <h2>Lucifer</h2>
+                <p>Panthéon grec</p>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="23"
+                  viewBox="0 0 24 23"
+                  fill="none"
+                >
+                  <path
+                    d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                    fill="#279EF8"
+                  />
+                </svg>
+                <h3>Déesse de la guerre</h3>
+              </article>
+            </div>
+            <div class="col-12 col-lg-3">
+              <article>
+                <img
+                  src="/src/img/e681940e7fa761d9f8bf427dfd825db2567875d0.png"
+                  alt="Déesse Athena"
+                />
+                <h2>Hel</h2>
+                <p>Panthéon grec</p>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="23"
+                  viewBox="0 0 24 23"
+                  fill="none"
+                >
+                  <path
+                    d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                    fill="#279EF8"
+                  />
+                </svg>
+                <h3>Déesse de la guerre</h3>
+              </article>
+            </div>
+            <div class="col-12 col-lg-3">
+              <article>
+                <img
+                  src="/src/img/e681940e7fa761d9f8bf427dfd825db2567875d0.png"
+                  alt="Déesse Athena"
+                />
+                <h2>Isis</h2>
+                <p>Panthéon grec</p>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="23"
+                  viewBox="0 0 24 23"
+                  fill="none"
+                >
+                  <path
+                    d="M12 0.982788C5.85612 0.982788 0.857143 5.36404 0.857143 10.7488C0.857143 14.6893 3.60746 18.168 7.71428 19.6858V20.5148H1.71429V19.0123H0V22.0172H9.42857V18.7159L8.8577 18.5385C5.08557 17.3693 2.57143 14.2523 2.57143 10.7489C2.57143 6.17611 6.78259 2.48536 12 2.48536C17.2174 2.48536 21.4286 6.17611 21.4286 10.7489C21.4286 14.2523 18.9143 17.3693 15.1456 18.5385L14.5764 18.7159L14.5698 22.0172H24V19.0123H22.2857V20.5148H16.2874L16.2891 19.6843C20.3927 18.1663 23.1429 14.6891 23.1429 10.7488C23.1429 5.36404 18.1439 0.982788 12 0.982788Z"
+                    fill="#279EF8"
+                  />
+                </svg>
+                <h3>Déesse de la guerre</h3>
+              </article>
             </div>
           </div>
         </div>
       </section>
     </main>
     <footer>
-      <div class="flex">
-        <nav>
-          <ul>
-            <il>Mes favoris</il>
-            <il>Dieux populaires</il>
-            <il>Politique de confidentialité</il>
-          </ul>
-        </nav>
-        <nav>
-          <ul>
-            <li>youtube</li>
-            <li>facebook</li>
-            <li>instagram</li>
-          </ul>
-        </nav>
-      </div>
+      <nav>
+        <ul>
+          <il>Mes favoris</il>
+          <il>Dieux populaires</il>
+          <il>Politique de confidentialité</il>
+        </ul>
+      </nav>
+      <nav>
+        <ul>
+          <li>youtube</li>
+          <li>facebook</li>
+          <li>instagram</li>
+        </ul>
+      </nav>
+
+      <p>Atlas Divin @ 2025. Tous droits réservés</p>
     </footer>
     <script src="js/main.js" type="module"></script>
   </body>
