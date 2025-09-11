@@ -13,7 +13,7 @@
 
 .menu {
   position: fixed;
-  top: 0;
+  top: 88px;
   right: 0;
   bottom: 0;
   left: 0;
@@ -32,6 +32,8 @@
   background-color: var(--color-background-components);
   padding: 20px 0 20px;
   height: 213px;
+  border-top: 2px solid var(--color-text-secondary);
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
   gap: 32px;
   opacity: 1;
   pointer-events: auto;

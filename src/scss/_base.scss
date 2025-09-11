@@ -54,6 +54,14 @@ header h2 {
   color: var(--color-text-secondary);
 }
 
+header .menu button svg {
+  background-color: var(--color-text-main);
+  border: 1px solid var(--color-text-secondary);
+  border-radius: 4px;
+  padding: 8px 12px;
+  // wtf?
+}
+
 h1,
 h2,
 h3 {
