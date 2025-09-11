@@ -19,20 +19,30 @@
           <div class="col-6">
             <!-- "menu menu-burger" ou bie juste "menu-burger"? Peut-on mettre class ?-->
             <h2>Atlas Divin</h2>
-            <button
-              type="button"
-              id="dark-mode-btn"
-              class="header-dark-mode-btn"
-            >
-              Passer au dark mode
-            </button>
-            <button
-              type="button"
-              id="light-mode-btn"
-              class="header-light-mode-btn"
-            >
-              Passer au light mode
-            </button>
+
+            <div class="menu">
+              <nav>
+                <ul>
+                  <li>Mes favoris</li>
+                  <li>Dieu du jour</li>
+                  <li>Dieux populaires</li>
+                </ul>
+              </nav>
+              <button
+                type="button"
+                id="dark-mode-btn"
+                class="header-dark-mode-btn"
+              >
+                Passer au dark mode
+              </button>
+              <button
+                type="button"
+                id="light-mode-btn"
+                class="header-light-mode-btn"
+              >
+                Passer au light mode
+              </button>
+            </div>
             <div class="menu-burger">
               <button>
                 <svg
@@ -77,15 +87,6 @@
                   </defs>
                 </svg>
               </button>
-            </div>
-            <div class="menu">
-              <nav>
-                <ul>
-                  <li>Mes favoris</li>
-                  <li>Dieu du jour</li>
-                </ul>
-              </nav>
-              <button>dark</button>
             </div>
           </div>
         </div>
@@ -158,7 +159,7 @@
           </div>
         </div>
       </section>
-      <section>
+      <section class="god-articles">
         <!-- est-ce que je dois faire une section uniquement pour le groupe d'articles ou bien j'englobe avec les god-filter -->
         <div class="container">
           <div class="row">
