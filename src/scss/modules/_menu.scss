@@ -17,10 +17,7 @@
   right: 0;
   bottom: 0;
   left: 0;
-  padding: 50px;
-  height: 100px;
-  background: #ccc;
-  opacity: 0;
+  opacity: 1;
   pointer-events: none;
   transition: opacity 0.3s;
   transform: translateY(-100%);
@@ -28,6 +25,14 @@
 }
 
 .menu.is-active {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: var(--color-background-components);
+  padding: 20px 0 20px;
+  height: 213px;
+  gap: 32px;
   opacity: 1;
   pointer-events: auto;
   transform: translateY(0);
