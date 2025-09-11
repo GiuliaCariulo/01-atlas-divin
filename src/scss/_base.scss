@@ -4,7 +4,7 @@
   padding: 0;
 }
 
-:root {
+html {
   --color-background: #ffffff;
   --color-background-components: #bcbfc3;
   --color-text-main: #515050;
@@ -13,16 +13,27 @@
   --color-blue: #279ef8;
   --color-red: #f82727;
   --color-green: #12965d;
-  // // dark mode color
-  // --color-white: #ffffff;
-  // --color-gray-medium: #515050;
-  // --color-yellow: #f7f43e;
-  // --color-black: #000000;
-  // --color-green: #76e5b5;
-  // --color-blue: #a3d7ff;
-  // --color-red: #f8a7a7;
-  // --color-gray-light: #bcbfc3;
 }
+
+html[data-theme="light"] #light-mode-btn {
+  display: none;
+}
+
+html[data-theme="dark"] {
+  --color-background: #515050;
+  --color-background-components: #696a6c;
+  --color-text-main: #f7f6f6;
+  --text-secondary: #ffffff;
+  --color-yellow: #f7f43e;
+  --color-blue: #a3d7ff;
+  --color-red: #f8a7a7;
+  --color-green: #76e5b5;
+}
+
+html[data-theme="dark"] #dark-mode-btn {
+  display: none;
+}
+
 a {
   color: inherit;
 }
@@ -31,17 +42,10 @@ img,
 video {
   display: block;
 }
-// .row + .row {
-//   margin-top: 16px;
-// }
 
-// .row > .col,
-// .row > [class^="col-"] {
-//   padding-top: 12px;
-//   padding-bottom: 12px;
-//   background-color: rgba(86, 61, 124, 0.15);
-//   border: 1px solid rgba(86, 61, 124, 0.2);
-// }
+.h1 {
+  background-color: var(--color-text-main);
+}
 
 article img {
   max-width: 305px;
