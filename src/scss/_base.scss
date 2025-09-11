@@ -34,6 +34,25 @@ html[data-theme="dark"] #dark-mode-btn {
   display: none;
 }
 
+body {
+  font-family: "Bubbler One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: var(--color-text-main);
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Caesar Dressing", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.h1 {
+  background-color: red;
+}
+
 a {
   color: inherit;
 }
@@ -41,10 +60,6 @@ a {
 img,
 video {
   display: block;
-}
-
-.h1 {
-  background-color: var(--color-text-main);
 }
 
 article img {
